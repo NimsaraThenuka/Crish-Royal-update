@@ -1,0 +1,10 @@
+/* Font imports must be first */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Third-party CSS */
+@import 'slick-carousel/slick/slick.css';
+@import 'slick-carousel/slick/slick-theme.css';
+
+/* Tailwind and theme */
+@import './tailwind.css';
+@import './theme.css';
